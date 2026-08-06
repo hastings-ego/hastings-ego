@@ -17,7 +17,7 @@ I am a **Full-Stack Developer & Systems Builder** focused on crafting fast, scal
 - 🌱 Constantly sharpening my skills in **System Architecture**, **Linux Administration**, and **Payment Gateway Integrations**
 - 💬 Ask me about **PHP, Dynamic Forms, SQLite, Docker, Tailwind CSS, Nginx**
 - 📫 Reach me via **GitHub** or email at: **harstingsego@gmail.com**
-- ⚡ Fun fact: Dark UI mode with Royal Purple accents is the only proper way to write code!
+- ⚡ Fun fact: PHP is my most used programing language, Why ? (For the plot). 
 
 ---
 
@@ -38,6 +38,48 @@ I am a **Full-Stack Developer & Systems Builder** focused on crafting fast, scal
   </a>
 </p>
 
+---
+
+## Founding Projects 
+As a founder I am happy to brag that I am the developer and founder of the following platforms 
+
+### 1. Varsitymarket Technologies
+My SAAS, that allows users to create online stores with the new embedded engine which is dedicated to optimizing and creating the websites while using low infrastructure in terms of storage and RAM consumption. 
+
+<p align="left">
+  <a href="https://github.com/varsitymarket.tech" target="blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/varsitymarket.tech/" target="blank">
+    <img src="https://img.shields.io/badge/Instagram-0077B5?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:hastingsego@gmail.com" target="blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://varsitymarket.co.za" target="blank">
+    <img src="https://img.shields.io/badge/VarsityMarket-9333EA?style=for-the-badge&logo=firefox&logoColor=white" />
+  </a>
+</p>
+
+
+### 2. Levidoc Agency
+
+Building high-performance e-commerce experiences for the modern world.
+
+<p align="left">
+  <a href="https://github.com/levidoc" target="blank">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/levidoc.agency/" target="blank">
+    <img src="https://img.shields.io/badge/Instagram-0077B5?style=for-the-badge&logo=instagram&logoColor=white" />
+  </a>
+  <a href="mailto:levidoc00@gmail.com" target="blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://levidoc.varsitymarket.co.za" target="blank">
+    <img src="https://img.shields.io/badge/LEVIDOC-9333EA?style=for-the-badge&logo=firefox&logoColor=white" />
+  </a>
+</p>
 ---
 
 ## 🚀 Featured Projects
