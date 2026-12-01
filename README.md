@@ -16,7 +16,7 @@ I am a **Full-Stack Developer & Systems Builder** focused on crafting fast, scal
 - 🛠️ Deep-diving into **Container Orchestration**, **Nginx Reverse Proxies**, and **Cloudflare Tunnels**
 - 🌱 Constantly sharpening my skills in **System Architecture**, **Linux Administration**, and **Payment Gateway Integrations**
 - 💬 Ask me about **PHP, Dynamic Forms, SQLite, Docker, Tailwind CSS, Nginx**
-- 📫 Reach me via **GitHub** or email at: **harstingsego@gmail.com**
+- 📫 Reach me via **GitHub** or email at: **hastingsego@gmail.com**
 - ⚡ Fun fact: PHP is my most used programing language, Why ? (For the plot). 
 
 ---
